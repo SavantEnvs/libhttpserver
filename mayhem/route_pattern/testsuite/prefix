@@ -1,0 +1,7 @@
+/a/{x}/{y}
+/pre/fix
+POST /pre/fix/q/r HTTP/1.1
+Host: h
+Content-Length: 3
+
+a=b

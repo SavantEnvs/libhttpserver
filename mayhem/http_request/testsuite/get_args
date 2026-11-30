@@ -1,0 +1,4 @@
+GET /x?a=1&b=%41%42&c HTTP/1.1
+Host: h
+Cookie: sid=abc; t=2
+

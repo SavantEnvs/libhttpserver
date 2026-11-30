@@ -1,0 +1,8 @@
+GET /empty HTTP/1.1
+Host: h
+
+GET /throw HTTP/1.1
+Host: h
+
+DELETE /nope HTTP/1.0
+

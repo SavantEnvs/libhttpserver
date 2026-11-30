@@ -1,0 +1,8 @@
+/w/*
+/
+GET /w/anything/here HTTP/1.1
+Host: h
+
+PUT /fixed/1/2 HTTP/1.1
+Host: h
+

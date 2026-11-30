@@ -1,0 +1,5 @@
+/u/{id|[0-9]+}/x
+/p
+GET /u/12/x?a=1 HTTP/1.1
+Host: h
+

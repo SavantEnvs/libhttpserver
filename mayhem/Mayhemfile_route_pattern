@@ -1,0 +1,9 @@
+project: savantenvs/libhttpserver
+target: route_pattern
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/route_pattern/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_route_pattern
+    libfuzzer: true
+    timeout: 5

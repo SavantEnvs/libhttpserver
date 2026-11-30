@@ -1,0 +1,14 @@
+POST /u/1/s HTTP/1.1
+Host: h
+Content-Type: multipart/form-data; boundary=XX
+Content-Length: 98
+
+--XX
+Content-Disposition: form-data; name="a"
+
+v1
+--XX
+Content-Disposition: form-data
+
+nokey
+--XX--

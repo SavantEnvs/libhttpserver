@@ -1,0 +1,4 @@
+GET /u/42/../u/7?x=y HTTP/1.1
+Host: h
+Authorization: Basic YWRtaW46c2VjcmV0
+

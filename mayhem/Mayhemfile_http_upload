@@ -1,0 +1,9 @@
+project: savantenvs/libhttpserver
+target: http_upload
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http_upload/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_http_upload
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,10 @@
+GET /r/abc/def HTTP/1.1
+Host: h
+Authorization: Basic YWRtaW46c2VjcmV0
+
+PUT /r/1 HTTP/1.1
+Host: h
+
+GET /missing HTTP/1.1
+Host: h
+

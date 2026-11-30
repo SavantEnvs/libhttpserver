@@ -1,0 +1,4 @@
+GET /r/12 HTTP/1.1
+Host: h
+Authorization: Basic YWRtaW46c2VjcmV0
+

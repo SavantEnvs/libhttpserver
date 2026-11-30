@@ -1,0 +1,9 @@
+project: savantenvs/libhttpserver
+target: http_auth
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http_auth/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_http_auth
+    libfuzzer: true
+    timeout: 5

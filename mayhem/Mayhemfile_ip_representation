@@ -1,0 +1,9 @@
+project: savantenvs/libhttpserver
+target: ip_representation
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ip_representation/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ip_representation
+    libfuzzer: true
+    timeout: 5

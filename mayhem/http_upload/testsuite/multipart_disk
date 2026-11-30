@@ -1,0 +1,9 @@
+--BOUNDARY
+Content-Disposition: form-data; name="f"; filename="x.bin"
+
+
+--BOUNDARY
+Content-Disposition: form-data; filename="nokey"
+
+z
+--BOUNDARY--
